@@ -1,6 +1,6 @@
 # Laptop kept disconnecting from Wi-Fi
 
-**Device:** my own Windows laptop
+**Device:** my own Lenovo laptop, Windows 11 Home, Intel Wi-Fi 7 BE201 adapter
 
 **Result:** fixed by updating the Wi-Fi driver, with no repeat of the problem since
 
@@ -21,7 +21,7 @@ Both checks pointed to the laptop itself, so I suspected the Wi-Fi driver. A dri
 
 ## Fix
 
-I installed the updated Wi-Fi driver for the laptop. The random disconnects stopped and have not come back.
+In December 2026, I used Intel Driver & Support Assistant to install the updated Wi-Fi driver. The random disconnects stopped and have not come back.
 
 ## What I learned
 
