@@ -25,7 +25,8 @@ The script reads basic computer details and saves them to a text file. It does n
 
 4. Open `support-info.txt` in the same folder.
 
-The report includes the computer name and local IP addresses, so review it before sharing it.
+The report includes the computer name and network addresses, some of which may be public, so review it before sharing it.
+Tested on a Lenovo laptop running Windows 11 Home.
 
 ## Note
 
