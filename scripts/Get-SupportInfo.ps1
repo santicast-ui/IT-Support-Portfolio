@@ -3,7 +3,7 @@
     Saves basic computer details to a text file for a support technician.
 .DESCRIPTION
     Read-only: it changes no settings and sends nothing over the internet.
-    The report includes the computer name and local IP addresses.
+    The report includes the computer name and network addresses.
 .EXAMPLE
     .\Get-SupportInfo.ps1
 #>
