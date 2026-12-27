@@ -7,6 +7,7 @@ I'm Santiago Castillo, a software engineering student at Western Governors Unive
 | Item | What it shows |
 | --- | --- |
 | [Laptop kept disconnecting from Wi-Fi](troubleshooting/laptop-wifi-disconnects.md) | Finding the cause of a real problem on my own laptop |
+| [Upgraded memory and storage in an HP laptop](troubleshooting/HP-Laptop-Upgrade.md) | Installing hardware, and a checklist for doing it safely for a user |
 | [Connect to a school or work Wi-Fi network](guides/connect-to-wifi-windows-11.md) | Writing clear steps for non-technical users |
 | [Set up multi-factor sign-in](guides/set-up-multi-factor-sign-in.md) | Explaining a security task simply |
 | [Support info script](scripts/Get-SupportInfo.ps1) | Using PowerShell to collect the details a technician needs first |
